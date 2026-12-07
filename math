@@ -1,4 +1,4 @@
-while true:
+while True:
     A=int(input("Enter a number: "))
 
     if A==0:
